@@ -45,8 +45,8 @@ I welcome conversations about projects, ideas, freelance work, and future opport
 
 ## Contact
 - GitHub: https://github.com/femyfede
-- Email: your-email@example.com
-- Portfolio: https://your-portfolio-link.com
+- Email: femyfede@gmail.com
+- Portfolio: 
 
 ## Status
 I’m actively building, learning, and improving my projects in AI, software engineering, and web development.
