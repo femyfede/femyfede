@@ -1,6 +1,6 @@
 # femyfede
 
-Hi, I’m Femy — a developer focused on building practical machine learning and web solutions.
+Hi, I’m Femy a developer focused on building practical machine learning and web solutions.
 I enjoy creating projects that solve real problems and are easy to understand, use, and improve.
 My work blends data science, software engineering, and product thinking.
 I like building machine learning models that can support healthcare, agriculture, and business decisions.
